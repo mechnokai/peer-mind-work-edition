@@ -1,0 +1,4 @@
+.cache/
+*.sqlite*
+.DS_Store
+Thumbs.db

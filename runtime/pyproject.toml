@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peer-mind-context-engine"
+version = "2.0.0"
+description = "Reusable living-context engine with PeerMind Markdown adapter and OpenCode V2 plugin"
+requires-python = ">=3.11"
+dependencies = [
+    "PyYAML>=6.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["context_engine*", "peermind_adapter*", "peermind_runtime*"]

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "project": "peer-mind-2.0-sanitized-runtime",
+  "build_session_id": "ses_dcb438104ffeE77Dy2pzD7IFu1",
+  "model_route": "github-copilot/gemini-4-neon",
+  "input_handoff_sha256": "46cdfdd5fb55899dc4edb42af8313f76d45c6c3df19ef0f32f5eca1a5d68b278",
+  "file_count": 36,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7687,
+      "sha256": "bc99fbcafe9c4e3ae0c1ad80686fb0e6a221dc208f330b4a605d02a5aa4fbf36"
+    },
+    {
+      "path": "TEST_REPORT.md",
+      "bytes": 3194,
+      "sha256": "6a4a049aca72741e0352642fdae261c18ef5ca9eac9762f6e6db3f2f71792d1f"
+    },
+    {
+      "path": "context_engine/__init__.py",
+      "bytes": 608,
+      "sha256": "870fd246a58557b1b59ab2101082022b749355e67ea9f1e6705542bb78285de7"
+    },
+    {
+      "path": "context_engine/compiler.py",
+      "bytes": 14637,
+      "sha256": "20e3c8897ff600ce497720824853d104656b227efaa35f7b18412af15371109b"
+    },
+    {
+      "path": "context_engine/index.py",
+      "bytes": 21361,
+      "sha256": "b6b62e3c2adc863c3ede441b59df3fd57391784be7626c89d12c0f45ad13b529"
+    },
+    {
+      "path": "context_engine/interfaces.py",
+      "bytes": 6157,
+      "sha256": "dfb2f47277786b891466fa7b3a7f639f09b9b1020ef037d21fdcf9ba8c240a7f"
+    },
+    {
+      "path": "context_engine/models.py",
+      "bytes": 9342,
+      "sha256": "dbb7b6470d38dd3ee2d004ff647f36e2f501e1a7d00abdba934b62feb7e875de"
+    },
+    {
+      "path": "context_engine/retrieval.py",
+      "bytes": 8998,
+      "sha256": "f0c45f531de4d2215a11498502d8229fdbc6f2d142a366feb7b16eb23330cd01"
+    },
+    {
+      "path": "context_engine/session.py",
+      "bytes": 5357,
+      "sha256": "2cedb8d7cc761d46815d366b421b41a7cfa030da330de369344dda3b9383e7f5"
+    },
+    {
+      "path": "context_engine/tokenizer.py",
+      "bytes": 523,
+      "sha256": "b7358566f8441acf2fd0dfe8d2fb311f220011e13ba29571b3826c6456a9cca5"
+    },
+    {
+      "path": "context_engine/writeback.py",
+      "bytes": 9672,
+      "sha256": "609bf99dbcf2550d58198c501c3a81bf1c045b7e71a69bdfefd73fcae1b2ab27"
+    },
+    {
+      "path": "fixtures/memory/current-context.md",
+      "bytes": 401,
+      "sha256": "feff23f1f1dd7978b3564b5521d16f3949c2103e4779d5ea8e004733ef8b26f1"
+    },
+    {
+      "path": "fixtures/memory/decisions.md",
+      "bytes": 422,
+      "sha256": "bd657bb9af38850a4e6dbf776173541b6c1bc9c70fb1aad17438893e51a1cb99"
+    },
+    {
+      "path": "fixtures/memory/identity.md",
+      "bytes": 366,
+      "sha256": "32fd4b4d2b98d03e5263edf8f2a651dbbbce66d42d3b53f91e785cea026eb0dc"
+    },
+    {
+      "path": "fixtures/memory/manifest.yaml",
+      "bytes": 609,
+      "sha256": "c49174c64493df728cc20bde9d0d0930658cdb68f9df71b484eb0bb8cbdb144b"
+    },
+    {
+      "path": "fixtures/memory/relationships.md",
+      "bytes": 271,
+      "sha256": "bfab0d9b0be26d832e12a10eecb3e6c9073ce88167247a1cb20f42d7dd1c6f99"
+    },
+    {
+      "path": "fixtures/memory/restricted-notebook.md",
+      "bytes": 321,
+      "sha256": "9024a550b75960a64e9495eb09f1ff399b8ec8c30e82d133da4f7be30159c8ee"
+    },
+    {
+      "path": "fixtures/reference/deployment-checklist.md",
+      "bytes": 484,
+      "sha256": "b35d3cc72a54feef2eb5348e328ec8c22ad785b282b94fc14d113c4161a1cd18"
+    },
+    {
+      "path": "fixtures/session/turns.json",
+      "bytes": 448,
+      "sha256": "0c1f5a34da7d9b7f57437e6b11c73ef45bd66505959ed45c6eecc730bce3dd37"
+    },
+    {
+      "path": "peermind_adapter/__init__.py",
+      "bytes": 470,
+      "sha256": "5f8e6ce009fe554b616569f829ced256a884829143c7b08a418385f4cc7250e6"
+    },
+    {
+      "path": "peermind_adapter/manifest.py",
+      "bytes": 5580,
+      "sha256": "cefe83e29f110646cb601ac2922bd26ed94d80f5b812cb3a827bec54e18c64d7"
+    },
+    {
+      "path": "peermind_adapter/markdown_store.py",
+      "bytes": 12637,
+      "sha256": "04dc23e45859a34498755f267ec714c919258c63e61c15129f2f72d819f610cb"
+    },
+    {
+      "path": "peermind_adapter/reference_store.py",
+      "bytes": 1170,
+      "sha256": "af29a2ea24f2fca442e670a2c623d5b88636b7f4fe18e3e4f45eb6a09c5561ca"
+    },
+    {
+      "path": "peermind_runtime/__init__.py",
+      "bytes": 186,
+      "sha256": "a91d4a03ae94f0724d4b426c6a9ae819d646fb6d1cd46c6c4570b9130360ce47"
+    },
+    {
+      "path": "peermind_runtime/cli.py",
+      "bytes": 5287,
+      "sha256": "796d4f863e526a25019f313003ca71d8560f06e51849bdd7da4ca8e3a2c7fae7"
+    },
+    {
+      "path": "peermind_runtime/runtime.py",
+      "bytes": 4741,
+      "sha256": "7a01cee4e3170ca0f03dad25261fe58349dd8de28bf8be5c553b32ba156a2315"
+    },
+    {
+      "path": "plugin/package.json",
+      "bytes": 372,
+      "sha256": "77c5564e1ff190bfa482be6c9cbf5addf7ef9bd3422888426e89e4516919f466"
+    },
+    {
+      "path": "plugin/src/engine-client.ts",
+      "bytes": 2696,
+      "sha256": "d110897119f24244610fd3801b6f3f4b9e64611744c6106552810250cf4bd712"
+    },
+    {
+      "path": "plugin/src/index.ts",
+      "bytes": 6450,
+      "sha256": "ddb9b8987a036173e001bdd97a31ec758e9269b040e9cee348c8da9b0b88486e"
+    },
+    {
+      "path": "plugin/src/title.ts",
+      "bytes": 933,
+      "sha256": "bd0473ab30d8f94fb906784c641efa17e0481f6e8d2feb4f41995160d7d37486"
+    },
+    {
+      "path": "plugin/src/types.ts",
+      "bytes": 2591,
+      "sha256": "f391420770427bfae91b7a71b8eafab5e0a4dc3aad921616667dacaf80b4e1f9"
+    },
+    {
+      "path": "plugin/tests/peer-context.test.ts",
+      "bytes": 8518,
+      "sha256": "8fc5d23e56b184042773fa52464d74dfef111069f36a47d9a5782c01482a5bae"
+    },
+    {
+      "path": "plugin/tsconfig.json",
+      "bytes": 298,
+      "sha256": "37d82dca3e6154df69b7a11c07282916e3b2299cec5892e6bdda307b2afee816"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 419,
+      "sha256": "c300b929a223186d8e7e2103c6b080569302fee6fab51efe2a2813954f7a1776"
+    },
+    {
+      "path": "tests/test_acceptance_spec.py",
+      "bytes": 20070,
+      "sha256": "c984ebde3edb4710a958ddaa51627a8a73898aa89f55bb76e4b26779b2b86a10"
+    },
+    {
+      "path": "tests/test_engine_semantics.py",
+      "bytes": 13958,
+      "sha256": "5e63b6755c9ff3cd8a0fcf2613a2c7b891ff56c2a73666925b7254f2f3a2dc6f"
+    }
+  ],
+  "test_summary": {
+    "python_unittest": {
+      "passed": 16,
+      "failed": 0
+    },
+    "typescript_plugin_node_test": {
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "known_gaps": [
+    "Plugin was verified against an in-process OpenCode V2 hook harness and real Python CLI subprocesses, not installed on a live OpenCode server (prohibited by build isolation).",
+    "TypeScript compiler (tsc) is not installed in this isolated environment; plugin TypeScript syntax and runtime behavior were verified directly via Node v26.12.1 --experimental-strip-types.",
+    "Production MemoryExtractorLLM provider integration is intentionally left behind the MemoryExtractorLLM protocol interface and tested with a deterministic fake extractor.",
+    "Remote git push with authenticated SSH profiles is left behind the GitSyncAdapter interface; DryRunGitSync and LocalSyntheticGitSync (local commit only) are implemented and tested.",
+    "ContextIndex.restore_revision() restores the SQLite index and FTS5 state with an audit revision; writing restored revisions back to canonical Markdown files is left as an explicit Mine integration choice."
+  ]
+}

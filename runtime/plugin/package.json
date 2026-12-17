@@ -1,0 +1,24 @@
+{
+  "name": "@peermind/opencode-peer-context",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "OpenCode V2 peer-context plugin for active per-turn memory assembly and deterministic titles",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/peer-context.test.ts",
+    "build": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

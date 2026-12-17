@@ -1,0 +1,25 @@
+version: 1
+files:
+  identity.md:
+    scope: core
+    fixed_core: true
+  current-context.md:
+    scope: current
+    fixed_core: true
+  decisions.md:
+    scope: decisions
+  relationships.md:
+    scope: relationships
+  restricted-notebook.md:
+    scope: restricted
+    restricted: true
+    open_triggers:
+      - "notebook"
+      - "reflective writing"
+sections:
+  decisions.md#Use Blue Deployments for Falcon:
+    superseded_by: decisions.md#Use Green Deployments for Falcon
+  decisions.md#Use Green Deployments for Falcon:
+    supersedes:
+      - decisions.md#Use Blue Deployments for Falcon
+    current: true

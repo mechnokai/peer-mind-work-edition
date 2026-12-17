@@ -1,0 +1,14 @@
+.handoff-server/
+.test-profile/
+.post-turn-profile/
+.real-store/
+.cache/
+runtime-output.tar.gz
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+node_modules/
+dist/
+notes/

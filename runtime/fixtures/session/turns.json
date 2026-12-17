@@ -1,0 +1,22 @@
+[
+  {
+    "id": "turn-1",
+    "role": "user",
+    "text": "Which deployment strategy did I choose for Project Falcon?"
+  },
+  {
+    "id": "turn-2",
+    "role": "user",
+    "text": "What would Morgan want documented before we execute it?"
+  },
+  {
+    "id": "turn-3",
+    "role": "user",
+    "text": "Can we talk about my reflective writing notebook?"
+  },
+  {
+    "id": "turn-4",
+    "role": "user",
+    "text": "Why does that matter to me?"
+  }
+]

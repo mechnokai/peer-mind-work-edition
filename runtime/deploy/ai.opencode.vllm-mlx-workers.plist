@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>ai.opencode.vllm-mlx-workers</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/YOUR_USER/.local/bin/vllm-mlx</string>
+		<string>serve</string>
+		<string>mlx-community/Qwen3.8-27B-4bit</string>
+		<string>--served-model-name</string>
+		<string>qwen3.8</string>
+		<string>--host</string>
+		<string>127.0.0.1</string>
+		<string>--port</string>
+		<string>8002</string>
+		<string>--max-tokens</string>
+		<string>4096</string>
+		<string>--max-request-tokens</string>
+		<string>4096</string>
+		<string>--max-num-seqs</string>
+		<string>2</string>
+		<string>--continuous-batching</string>
+		<string>--enable-auto-tool-choice</string>
+		<string>--tool-call-parser</string>
+		<string>qwen3.5</string>
+		<string>--reasoning-parser</string>
+		<string>qwen3</string>
+		<string>--default-chat-template-kwargs</string>
+		<string>{"enable_thinking":false}</string>
+		<string>--offline</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/YOUR_USER</string>
+		<key>PATH</key>
+		<string>/Users/YOUR_USER/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>HF_HOME</key>
+		<string>/Users/YOUR_USER/.cache/huggingface</string>
+		<key>VLLM_MLX_SIMPLE_ENGINE_LOCK_ADMISSION</key>
+		<string>wait</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>WorkingDirectory</key>
+	<string>/Users/YOUR_USER</string>
+	<key>StandardOutPath</key>
+	<string>/Users/YOUR_USER/.local/state/vllm-mlx-workers/server.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/YOUR_USER/.local/state/vllm-mlx-workers/server.log</string>
+</dict>
+</plist>
